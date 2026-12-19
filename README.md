@@ -14,7 +14,7 @@ Score : 20
 ##                                                        ##
 ##                         []                             ##
 ##                                                        ##
-##                  ooOO                                  ##
+##                 oooOO                                  ##
 ##                                                        ##
 ##                                                        ##
 ############################################################
@@ -68,31 +68,33 @@ Score : 20
 **1. Clone the repository**
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/suprio-dev/Xenzia-Classic-Snake-Game-.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd <PROJECT_DIRECTORY>
+cd Xenzia-Classic-Snake-Game-
 ```
 
 **3. Compile the source code**
 
 ```bash
-gcc main.c -o snake
+gcc xenzia.c -o snake
 ```
 
 **4. Run the game**
 
+In PowerShell or Command Prompt:
+
 ```bash
-./snake
+.\snake.exe
 ```
 
-On Windows, you can also run:
+In Git Bash:
 
 ```bash
-snake.exe
+./snake
 ```
 
 ## ⚙️ Game Configuration
@@ -122,9 +124,9 @@ This project helped explore and practice:
 ## 📁 Project Structure
 
 ```text
-Snake-Game/
+Xenzia-Classic-Snake-Game-/
 │
-├── main.c
+├── xenzia.c
 └── README.md
 ```
 
